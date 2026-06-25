@@ -57,7 +57,7 @@ We are actively expanding our network of elite software engineers, system archit
 
 1.  Prepare your updated CV, highlighting your expertise in system design, mobile computation, or machine learning.
 2.  Include a brief, direct cover letter outlining your architectural philosophy and why you belong at Fractal.
-3.  Forward your portfolio and documentation to **[Insert Official Organization Email]**.
+3.  Forward your portfolio and documentation to **ahmadhassan.bted@gmail.com**.
 
 *Only candidates who demonstrate a profound understanding of low-coupled, highly cohesive system design will be contacted.*
 
