@@ -2,24 +2,24 @@
 
 ![Fractal Ecosystem Architecture](assets/22.png)
 
-# Fractal Compute Orchestrations
-### Decentralized Edge Intelligence, Federated Learning, and Mesh Pipeline Parallelism
+# ❖ F R A C T A L
+**C O M P U T E &nbsp; O R C H E S T R A T I O N S**
+<br><br>
+**Pioneering the Future of Decentralized Intelligence.**
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat-square)](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace/blob/master/LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Android_%7C_Python-6E44FF.svg?style=flat-square)](#)
-[![Design](https://img.shields.io/badge/Design_Case_Study-Behance-0057ff.svg?logo=behance&style=flat-square)](https://www.behance.net/gallery/221459335/Fractal)
-[![Status](https://img.shields.io/badge/Status-Active_Development-success.svg?style=flat-square)](#)
-[![Architecture](https://img.shields.io/badge/Architecture-Federated_Learning_%26_Pipeline_Parallelism-orange.svg?style=flat-square)](#)
-[![Maintainer](https://img.shields.io/badge/Maintained_by-Ahmad_Hassan_(B--Ted)-red.svg?style=flat-square)](https://github.com/Fractal-Compute-Orchestrations)
+[![Enterprise Grade](https://img.shields.io/badge/Architecture-Enterprise_Grade-black?style=for-the-badge)](#)
+[![Federated Learning](https://img.shields.io/badge/AI-Federated_Learning-black?style=for-the-badge)](#)
+[![On-Device Computation](https://img.shields.io/badge/Compute-Edge_Native-black?style=for-the-badge)](#)
+[![Design Case Study](https://img.shields.io/badge/Design_Case_Study-Behance-black?style=for-the-badge&logo=behance)](https://www.behance.net/gallery/221459335/Fractal)
 
-**Pioneering the Future of Decentralized Edge Intelligence.**
+<br>
 
 [FractalWorkspace](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace) | [FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore) | [FractalAndroid](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid) | [Design Case Study](https://www.behance.net/gallery/221459335/Fractal)
 
 ---
 </div>
 
-## Executive Overview
+## ⬡ Executive Overview
 
 Fractal is an enterprise-grade distributed computing ecosystem engineered to harvest fragmented consumer compute across mobile edge devices while strictly preserving user privacy and device health. The framework treats edge devices not merely as remote processors, but as autonomous, resource-constrained nodes operating under human-centric constraints.
 
@@ -30,17 +30,17 @@ By bridging centralized control plane orchestration with on-device machine learn
 
 ---
 
-## Core Ecosystem Repositories
+## ⬡ Core Ecosystem Repositories
 
-| Repository | Role | Technology Stack | Description |
+| Subsystem | Designation | Technology Stack | Architectural Role |
 | :--- | :--- | :--- | :--- |
-| **[`FractalWorkspace`](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace)** | Master Ecosystem Nexus | Git Submodules, System Specs | Master umbrella repository coordinating all submodules, architecture blueprints, unified documentation, and multi-repo development workflows. |
-| **[`FractalCore`](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** | Control Plane & Slicer | Python 3.10+, Flask, TFLite, PyTorch, Firestore | Central orchestration server, multi-tenant session isolation, data segment dispatching, FedAvg weight aggregator, and offline neural graph compiler. |
-| **[`FractalAndroid`](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid)** | Edge Node Execution Engine | Kotlin, Android SDK (API 24+), TFLite, ExecuTorch, MVVM | Native Android edge client application executing on-device training, real-time hardware telemetry gating (SoC temperature, battery SoC, memory pressure), and WiFi Bank rewards. |
+| **[`FractalWorkspace`](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace)** | **The Nexus** | Git Submodules, System Specs | Master umbrella repository coordinating all submodules, architecture blueprints, unified documentation, and multi-repo development workflows. |
+| **[`FractalCore`](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** | **The Engine** | Python 3.10+, Flask, TFLite, PyTorch, Firestore | Central orchestration server, multi-tenant session isolation, data segment dispatching, FedAvg weight aggregator, and offline neural graph compiler. |
+| **[`FractalAndroid`](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid)** | **The Node** | Kotlin, Android SDK (API 24+), TFLite, ExecuTorch, MVVM | Native Android edge client application executing on-device training, real-time hardware telemetry gating (SoC temperature, battery SoC, memory pressure), and WiFi Bank rewards. |
 
 ---
 
-## Core Architectural Paradigms
+## ⬡ System Architecture & Paradigms
 
 ```mermaid
 graph TD
@@ -80,7 +80,7 @@ graph TD
 
 ---
 
-## Technical Specifications & System Contracts
+## ⬡ Technical Specifications & System Contracts
 
 | Contract Name | Target Subsystem | Engineering Specification |
 | :--- | :--- | :--- |
@@ -92,17 +92,24 @@ graph TD
 
 ---
 
-## Industry Validation & Accolades
+## ⬡ Industry Validation & Accolades
 
 - **Design Presentation**: View the official [Design Case Study on Behance](https://www.behance.net/gallery/221459335/Fractal).
 - **Academic & Industry Recognition**: Formally recognized for technical excellence and innovative distributed architecture at the Air University FYP Open House 2026.
 
 ---
 
-## Join the Initiative & Contact
+## ⬡ Join the Fractal Initiative
 
 Fractal is actively expanding its core research and systems engineering initiatives. For architectural inquiries, academic collaborations, or engineering positions:
 
 - **Lead Architect**: [Ahmad Hassan (B-Ted)](https://github.com/Fractal-Compute-Orchestrations)
 - **Email**: `ahmadhassan.bted@gmail.com`
 - **Organization**: [Fractal-Compute-Orchestrations](https://github.com/Fractal-Compute-Orchestrations)
+
+<br>
+
+<div align="center">
+  <b>F R A C T A L &nbsp; N E T W O R K</b><br>
+  <i>Decentralize Everything.</i>
+</div>
