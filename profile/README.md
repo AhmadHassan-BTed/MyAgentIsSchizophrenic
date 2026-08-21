@@ -82,17 +82,13 @@ graph TD
 
 ## Technical Specifications & System Contracts
 
-```text
-+------------------------+---------------------------------------+---------------------------------------+
-| Contract Name          | Target Subsystem                      | Engineering Specification             |
-+------------------------+---------------------------------------+---------------------------------------+
-| Partition Weight Limit | Slicer Compiler & Storage Tier        | Binary slice <= 150MB (.pte / .tflite)|
-| Activation Size Limit  | Inter-Node Transport Mesh             | Tensor frame <= 4,100 bytes (INT8)    |
-| Hardware Telemetry Gate| On-Device Execution (OperationControl)| Battery >= 50% or Charging, Temp <=40C|
-| Tenant Sandboxing      | Storage & Route Isolation             | Physical silo: data/tenants/{user}/   |
-| Stateless Auth Token   | Ingress Gateway                       | X-Auth-Token (secrets.token_hex(32))  |
-+------------------------+---------------------------------------+---------------------------------------+
-```
+| Contract Name | Target Subsystem | Engineering Specification |
+| :--- | :--- | :--- |
+| **Partition Weight Limit** | Slicer Compiler & Storage Tier | Binary slice $\le$ 150MB (`.pte` / `.tflite`) |
+| **Activation Size Limit** | Inter-Node Transport Mesh | Tensor frame $\le$ 4,100 bytes (INT8) |
+| **Hardware Telemetry Gate** | On-Device Execution (`OperationControl`) | Battery $\ge$ 50% or Charging == True, Battery Temp $\le$ 40.0 C |
+| **Tenant Sandboxing** | Storage & Route Isolation | Physical silo: `data/tenants/{username}/` |
+| **Stateless Auth Token** | Ingress Gateway | `X-Auth-Token` (`secrets.token_hex(32)`) |
 
 ---
 
