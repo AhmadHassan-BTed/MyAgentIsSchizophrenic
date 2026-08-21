@@ -101,6 +101,12 @@ graph TD
 
 ## ⬡ Join the Fractal Initiative
 
+<div align="center">
+  <img src="assets/12.png" width="100%" alt="Fractal Headquarters">
+</div>
+
+<br>
+
 Fractal is actively expanding its core research and systems engineering initiatives. For architectural inquiries, academic collaborations, or engineering positions:
 
 - **Lead Architect**: [Ahmad Hassan (B-Ted)](https://github.com/Fractal-Compute-Orchestrations)
