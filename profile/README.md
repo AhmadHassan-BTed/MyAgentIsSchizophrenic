@@ -36,7 +36,7 @@ By bridging centralized control plane orchestration with on-device machine learn
 | :--- | :--- | :--- | :--- |
 | **[`FractalWorkspace`](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace)** | **The Nexus** | Git Submodules, System Specs | Master umbrella repository coordinating all submodules, architecture blueprints, unified documentation, and multi-repo development workflows. |
 | **[`FractalCore`](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** | **The Engine** | Python 3.10+, Flask, TFLite, PyTorch, Firestore | Central orchestration server, multi-tenant session isolation, data segment dispatching, FedAvg weight aggregator, and offline neural graph compiler. |
-| **[`FractalAndroid`](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid)** | **The Node** | Kotlin, Android SDK (API 24+), TFLite, ExecuTorch, MVVM | Native Android edge client application executing on-device training, real-time hardware telemetry gating (SoC temperature, battery SoC, memory pressure), and WiFi Bank rewards. |
+| **[`FractalAndroid`](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid)** | **The Node** | Kotlin, Android SDK (API 24+), TFLite, MVVM | Native Android edge client application executing on-device training, real-time hardware telemetry gating (SoC temperature, battery SoC, memory pressure), and WiFi Bank rewards. |
 
 ---
 
