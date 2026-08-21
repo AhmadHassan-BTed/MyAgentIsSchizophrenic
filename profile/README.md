@@ -2,7 +2,7 @@
 
 ![Fractal Ecosystem Architecture](assets/22.png)
 
-# ❖ F R A C T A L
+# F R A C T A L
 **C O M P U T E &nbsp; O R C H E S T R A T I O N S**
 <br><br>
 **Pioneering the Future of Decentralized Intelligence.**
