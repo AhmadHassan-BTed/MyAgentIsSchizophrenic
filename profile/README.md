@@ -10,7 +10,7 @@
 [![Enterprise Grade](https://img.shields.io/badge/Architecture-Enterprise_Grade-black?style=for-the-badge)](#)
 [![Federated Learning](https://img.shields.io/badge/AI-Federated_Learning-black?style=for-the-badge)](#)
 [![On-Device Computation](https://img.shields.io/badge/Compute-Edge_Native-black?style=for-the-badge)](#)
-[![License](https://img.shields.io/badge/License-Proprietary_Non--Commercial-black?style=for-the-badge)](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace/blob/master/LICENSE)
+[![License](https://img.shields.io/badge/License-Proprietary_Non--Commercial_v3.0-black?style=for-the-badge)](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace/blob/master/LICENSE)
 [![Design Case Study](https://img.shields.io/badge/Design_Case_Study-Behance-black?style=for-the-badge&logo=behance)](https://www.behance.net/gallery/221459335/Fractal)
 
 <br>
