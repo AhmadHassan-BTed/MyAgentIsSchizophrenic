@@ -47,6 +47,9 @@
     <!-- robot speech bubble -->
     <path d="M110 40 C 230 30, 420 30, 488 48 C 504 70, 504 116, 488 134 C 400 148, 280 146, 230 140 L 196 184 L 200 138 C 150 136, 116 130, 108 116 C 98 96, 98 58, 110 40 Z"/>
 
+    <!-- hand-drawn tick after "all tests pass" -->
+    <path d="M398 70 l 11 14 l 24 -30" stroke-width="4.5"/>
+
     <!-- doctor: chair -->
     <path d="M764 300 L 900 296 M 770 300 L 764 392 M 892 298 L 900 392 M 900 296 L 908 196"/>
     <!-- doctor: body -->
@@ -71,7 +74,7 @@
 
   <!-- handwriting -->
   <g font-family="'Comic Neue','Comic Sans MS','Chalkboard SE','Marker Felt',cursive" fill="#111">
-    <text x="300" y="86" font-size="30" font-weight="700" text-anchor="middle">all tests pass ✅</text>
+    <text x="285" y="86" font-size="30" font-weight="700" text-anchor="middle">all tests pass</text>
     <text x="300" y="118" font-size="19" text-anchor="middle">(i did not run them)</text>
     <text x="778" y="62" font-size="21" text-anchor="middle">and when did you first start</text>
     <text x="778" y="90" font-size="21" text-anchor="middle">importing utils.net?</text>
