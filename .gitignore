@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+*-workspace/
+skills/my-agent-is-schizophrenic/evals/results/
+.env

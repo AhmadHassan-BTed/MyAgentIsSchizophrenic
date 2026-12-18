@@ -1,0 +1,13 @@
+{
+  "name": "my-agent-is-schizophrenic",
+  "version": "0.1.0",
+  "description": "Evidence-based therapy for AI agents: 7 pillars borrowed from schizophrenia treatment (external memory, reality testing, metacognitive training, routines, adherence, insight checks, relapse prevention) that stop agents forgetting rules, hallucinating, drifting, looping and faking 'done'.",
+  "author": {
+    "name": "Ahmad Hassan (B-Ted)",
+    "url": "https://github.com/AhmadHassan-BTed"
+  },
+  "homepage": "https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic",
+  "repository": "https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic",
+  "license": "MIT",
+  "keywords": ["claude-code", "skill", "agents", "hallucination", "memory", "context-compaction", "reliability"]
+}

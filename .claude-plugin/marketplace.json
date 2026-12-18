@@ -1,0 +1,21 @@
+{
+  "name": "my-agent-is-schizophrenic",
+  "owner": {
+    "name": "Ahmad Hassan (B-Ted)",
+    "url": "https://github.com/AhmadHassan-BTed"
+  },
+  "metadata": {
+    "description": "Therapy for AI agents that forget, hallucinate and say 'All tests pass' without running tests."
+  },
+  "plugins": [
+    {
+      "name": "my-agent-is-schizophrenic",
+      "source": "./",
+      "description": "Evidence-based therapy for AI agents: CHART.md external memory, reality testing, two-hypothesis debugging, scope fences, Chart re-reads after compaction, a Discharge Exam before 'done', and a three-strikes stop rule.",
+      "version": "0.1.0",
+      "author": { "name": "Ahmad Hassan (B-Ted)" },
+      "license": "MIT",
+      "keywords": ["skill", "agents", "hallucination", "memory", "reliability"]
+    }
+  ]
+}
