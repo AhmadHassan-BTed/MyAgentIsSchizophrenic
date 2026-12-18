@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/logo.png" alt="MyAgentIsSchizophrenic" width="180"/>
+<img src="docs/assets/logo.png" alt="MyAgentIsSchizophrenic" width="280"/>
 
 # MyAgentIsSchizophrenic
 
